@@ -4,7 +4,7 @@
 
  - Create a [HOC] with Auth header
 
-```
+```jsx
 import React from 'react';
 import { connect } from 'react-redux';
 
