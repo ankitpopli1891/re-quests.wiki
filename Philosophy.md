@@ -1,6 +1,6 @@
 # Why react-requests ?
 
-First we need to get a little [intro][1] as to why [redux-thunk] exists.
+First we need to get a little [intro][1] as to why [redux-thunk] exists, and the [problems] associated with it.
 
 > Redux Thunk [middleware] allows you to write action creators that 
 > return a function instead of an action. The thunk can be used to 
@@ -78,4 +78,5 @@ This helped us reduce the no of actions being dispatched that only changed the l
 [1]: https://stackoverflow.com/questions/35411423/how-to-dispatch-a-redux-action-with-a-timeout/35415559#35415559
 [redux-thunk]: https://github.com/gaearon/redux-thunk
 [middleware]: https://github.com/reactjs/redux/blob/master/docs/advanced/Middleware.md
+[problems]: https://twitter.com/dan_abramov/status/800310164792414208
 [Request]: https://github.com/ankitpopli1891/react-requests/blob/master/src/index.js#L6
