@@ -41,21 +41,15 @@ Now since the problem seems to be well understood, let's have a look at the exam
 <Request
     url='https://my-awesome-doma.in/me'
     onSuccess={this.myAwesomeResponseHandler}
-    renderOnStart={() => {
-        return (
-            <MyAwesomeSpinner />
-        )
-    }}
-    renderOnSuccess={() => {
-        return (
-            <MyAwesomeContent />
-        )
-    }}
-    renderOnError={() => {
-        return (
-            <MyAwesomeErrorMessage />
-        )
-    }}
+    <Request.Start>
+        <MyAwesomeSpinner />
+    </Request.Start>
+    <Request.Success>
+        <MyAwesomeContent />
+    </Request.Success>
+    <Request.Failure>
+        <MyAwesomeErrorMessage />
+    </Request.Failure>
 />
 ```
 
