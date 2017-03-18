@@ -1,5 +1,32 @@
 # Recipes
 
+## Defer the request until a button is clicked
+
+```jsx
+<Request
+    url='https://my-awesome-doma.in/me'
+    defer={true}                            {/* <----------- Tell the Request component to defer the request */}
+    onSuccess={this.myAwesomeResponseHandler} />
+
+    <View>
+        <Request.Defer action="onPress">    {/* <----------------- "onClick" for DOM click */}
+        {/*The defer component passes on the prop to make sure the request is fired when button is pressed */} 
+            <Button title="Get My Awesome Data" />
+        </Request.Defer>
+        <Request.Start>
+            <MyAwesomeSpinner />
+        </Request.Start>
+        <Request.Success>
+            <MyAwesomeContent />
+        </Request.Success>
+        <Request.Failure>
+            <MyAwesomeErrorMessage />
+        </Request.Failure>
+    </View>
+</Request>
+
+```
+
 ## Adding authorization header
 
  - Create a [HOC] with Auth header
