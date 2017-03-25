@@ -35,7 +35,7 @@
 import React from 'react';
 import { connect } from 'react-redux';
 
-import Request from 'react-requests';
+import Request from 're-quests';
 
 
 class AuthRequest extends React.Component {
